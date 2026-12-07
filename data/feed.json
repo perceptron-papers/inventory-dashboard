@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Aurora Widget",
+    "sku": "WID-001",
+    "stock": 42
+  },
+  {
+    "name": "Borealis Widget",
+    "sku": "WID-002",
+    "stock": 23
+  },
+  {
+    "name": "Cobalt Gadget",
+    "sku": "GAD-101",
+    "stock": 88
+  },
+  {
+    "name": "Drift Gadget",
+    "sku": "GAD-102",
+    "stock": 5
+  },
+  {
+    "name": "Ember Sprocket",
+    "sku": "SPR-201",
+    "stock": 230
+  },
+  {
+    "name": "Fable Sprocket",
+    "sku": "SPR-202",
+    "stock": 64
+  }
+]
